@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Languages pushed in 2026: JavaScript 27.8%, Python 26.9%, TypeScript 21.5%, EJS 13.2%, CSS 5.6%, Other 4.9%">
+<title>Languages pushed in 2026: JavaScript 27.8%, Python 26.9%, TypeScript 21.5%, EJS 13.2%, CSS 5.6%, Other 4.9%</title>
+<style>
+.d{font-family:'Didot','Bodoni 72','Bodoni MT','Playfair Display',Georgia,'Times New Roman',serif}
+.t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif}
+.sc{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif;letter-spacing:2.6px}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:.8}}
+.spot{animation:glow 6s ease-in-out infinite}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x=".5" y=".5" width="411" height="319" rx="3" fill="#fbf8f2" stroke="#d8cfbf"/>
+<rect x="6.5" y="6.5" width="399" height="307" rx="1" fill="none" stroke="#b08d57" stroke-width=".8"/>
+
+<text x="24" y="38" class="d" font-size="21" fill="#1f1c18" text-anchor="start">The Palette</text>
+<text x="24" y="56" class="sc" font-size="9.5" fill="#7d5f30" text-anchor="start">LANGUAGES, BY 2026 COMMITS</text><rect x="26" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<rect x="24" y="74" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
+<rect x="30" y="80" width="100" height="58" fill="#f1e05a"/>
+<text x="32" y="156" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">JavaScript</text>
+<text x="32" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">27.8% of the canvas</text><rect x="152" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<rect x="150" y="74" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
+<rect x="156" y="80" width="100" height="58" fill="#3572A5"/>
+<text x="158" y="156" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">Python</text>
+<text x="158" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">26.9% of the canvas</text><rect x="278" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<rect x="276" y="74" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
+<rect x="282" y="80" width="100" height="58" fill="#3178c6"/>
+<text x="284" y="156" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">TypeScript</text>
+<text x="284" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">21.5% of the canvas</text><rect x="26" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<rect x="24" y="190" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
+<rect x="30" y="196" width="100" height="58" fill="#a91e50"/>
+<text x="32" y="272" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">EJS</text>
+<text x="32" y="286" class="t" font-size="11" font-style="italic" fill="#6f675c">13.2% of the canvas</text><rect x="152" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<rect x="150" y="190" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
+<rect x="156" y="196" width="100" height="58" fill="#663399"/>
+<text x="158" y="272" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">CSS</text>
+<text x="158" y="286" class="t" font-size="11" font-style="italic" fill="#6f675c">5.6% of the canvas</text><rect x="278" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<rect x="276" y="190" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
+<rect x="282" y="196" width="100" height="58" fill="#9aa0a6"/>
+<text x="284" y="272" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">Other</text>
+<text x="284" y="286" class="t" font-size="11" font-style="italic" fill="#6f675c">4.9% of the canvas</text>
+</svg>

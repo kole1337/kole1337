@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="2026: 1025 contributions, 126 commits, 1 PRs opened, 1 merged, 0 reviews">
+<title>2026: 1025 contributions, 126 commits, 1 PRs opened, 1 merged, 0 reviews</title>
+<style>
+.c{font-family:'Trajan Pro','Cinzel','Optima','Iowan Old Style',Georgia,'Times New Roman',serif;font-weight:600}
+.t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,serif}
+.st{stroke-dasharray:3.2 1.4;stroke-linecap:round;fill:none}
+@keyframes crawl{to{stroke-dashoffset:-23}}
+.crawl{animation:crawl 3s linear infinite}
+@keyframes flutter{0%,100%{transform:skewY(0)}50%{transform:skewY(-6deg)}}
+@keyframes spark{0%,100%{opacity:0}40%,60%{opacity:1}}
+@keyframes shine{0%,100%{opacity:.75}50%{opacity:1}}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+<pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="4" fill="#ece2c8"/><path d="M0,.5H4M.5,0V4" stroke="#d8cba8" stroke-width=".6"/>
+</pattern>
+<pattern id="w-terracotta" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+  <rect width="3.2" height="3.2" fill="#a65a3a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#81462d" stroke-width="1"/>
+</pattern>
+<pattern id="w-rust" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+  <rect width="3.2" height="3.2" fill="#8c3b2a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#6d2e21" stroke-width="1"/>
+</pattern>
+<pattern id="w-ochre" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(60)">
+  <rect width="3.2" height="3.2" fill="#c9a14a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#9d7e3a" stroke-width="1"/>
+</pattern>
+<pattern id="w-buff" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)">
+  <rect width="3.2" height="3.2" fill="#c7b08a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#9b896c" stroke-width="1"/>
+</pattern>
+<pattern id="w-sage" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+  <rect width="3.2" height="3.2" fill="#7c8a55"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#616c42" stroke-width="1"/>
+</pattern>
+<pattern id="w-green" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+  <rect width="3.2" height="3.2" fill="#3f5233"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#314028" stroke-width="1"/>
+</pattern>
+<pattern id="w-indigo" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(50)">
+  <rect width="3.2" height="3.2" fill="#3f5a7a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#31465f" stroke-width="1"/>
+</pattern>
+<pattern id="w-ink" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+  <rect width="3.2" height="3.2" fill="#2b3242"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#222733" stroke-width="1"/>
+</pattern>
+</defs>
+<clipPath id="fc"><rect width="840" height="220" rx="4"/></clipPath>
+<g clip-path="url(#fc)">
+  <rect width="840" height="220" fill="url(#weave)"/>
+  <rect x="0" y="6" width="840" height="22" fill="url(#weave)"/><path d="M13.86,26 L19.86,26 L33.94,8 L27.939999999999998,8 Z" fill="url(#w-terracotta)"/><path d="M55.66,26 L61.66,26 L75.74,8 L69.74,8 Z" fill="url(#w-sage)"/><path d="M97.46,26 L103.46,26 L117.54,8 L111.54,8 Z" fill="url(#w-indigo)"/><path d="M139.26000000000002,26 L145.26000000000002,26 L159.34,8 L153.34,8 Z" fill="url(#w-ochre)"/><path d="M181.06000000000003,26 L187.06000000000003,26 L201.14000000000001,8 L195.14000000000001,8 Z" fill="url(#w-green)"/><path d="M222.86000000000004,26 L228.86000000000004,26 L242.94000000000003,8 L236.94000000000003,8 Z" fill="url(#w-rust)"/><path d="M264.66,26 L270.66,26 L284.74000000000007,8 L278.74000000000007,8 Z" fill="url(#w-terracotta)"/><path d="M306.46000000000004,26 L312.46000000000004,26 L326.5400000000001,8 L320.5400000000001,8 Z" fill="url(#w-sage)"/><path d="M348.26000000000005,26 L354.26000000000005,26 L368.3400000000001,8 L362.3400000000001,8 Z" fill="url(#w-indigo)"/><path d="M390.06000000000006,26 L396.06000000000006,26 L410.1400000000001,8 L404.1400000000001,8 Z" fill="url(#w-ochre)"/><path d="M431.86000000000007,26 L437.86000000000007,26 L451.9400000000001,8 L445.9400000000001,8 Z" fill="url(#w-green)"/><path d="M473.6600000000001,26 L479.6600000000001,26 L493.7400000000001,8 L487.7400000000001,8 Z" fill="url(#w-rust)"/><path d="M515.4600000000002,26 L521.4600000000002,26 L535.5400000000001,8 L529.5400000000001,8 Z" fill="url(#w-terracotta)"/><path d="M557.2600000000001,26 L563.2600000000001,26 L577.34,8 L571.34,8 Z" fill="url(#w-sage)"/><path d="M599.0600000000001,26 L605.0600000000001,26 L619.14,8 L613.14,8 Z" fill="url(#w-indigo)"/><path d="M640.86,26 L646.86,26 L660.9399999999999,8 L654.9399999999999,8 Z" fill="url(#w-ochre)"/><path d="M682.66,26 L688.66,26 L702.7399999999999,8 L696.7399999999999,8 Z" fill="url(#w-green)"/><path d="M724.4599999999999,26 L730.4599999999999,26 L744.5399999999998,8 L738.5399999999998,8 Z" fill="url(#w-rust)"/><path d="M766.2599999999999,26 L772.2599999999999,26 L786.3399999999998,8 L780.3399999999998,8 Z" fill="url(#w-terracotta)"/><path d="M808.0599999999998,26 L814.0599999999998,26 L828.1399999999998,8 L822.1399999999998,8 Z" fill="url(#w-sage)"/><path d="M0,7H840M0,27H840" class="st" stroke="#2b3242" stroke-width="1.2"/>
+  <rect x="0" y="192" width="840" height="22" fill="url(#weave)"/><path d="M13.86,212 L19.86,212 L33.94,194 L27.939999999999998,194 Z" fill="url(#w-terracotta)"/><path d="M55.66,212 L61.66,212 L75.74,194 L69.74,194 Z" fill="url(#w-sage)"/><path d="M97.46,212 L103.46,212 L117.54,194 L111.54,194 Z" fill="url(#w-indigo)"/><path d="M139.26000000000002,212 L145.26000000000002,212 L159.34,194 L153.34,194 Z" fill="url(#w-ochre)"/><path d="M181.06000000000003,212 L187.06000000000003,212 L201.14000000000001,194 L195.14000000000001,194 Z" fill="url(#w-green)"/><path d="M222.86000000000004,212 L228.86000000000004,212 L242.94000000000003,194 L236.94000000000003,194 Z" fill="url(#w-rust)"/><path d="M264.66,212 L270.66,212 L284.74000000000007,194 L278.74000000000007,194 Z" fill="url(#w-terracotta)"/><path d="M306.46000000000004,212 L312.46000000000004,212 L326.5400000000001,194 L320.5400000000001,194 Z" fill="url(#w-sage)"/><path d="M348.26000000000005,212 L354.26000000000005,212 L368.3400000000001,194 L362.3400000000001,194 Z" fill="url(#w-indigo)"/><path d="M390.06000000000006,212 L396.06000000000006,212 L410.1400000000001,194 L404.1400000000001,194 Z" fill="url(#w-ochre)"/><path d="M431.86000000000007,212 L437.86000000000007,212 L451.9400000000001,194 L445.9400000000001,194 Z" fill="url(#w-green)"/><path d="M473.6600000000001,212 L479.6600000000001,212 L493.7400000000001,194 L487.7400000000001,194 Z" fill="url(#w-rust)"/><path d="M515.4600000000002,212 L521.4600000000002,212 L535.5400000000001,194 L529.5400000000001,194 Z" fill="url(#w-terracotta)"/><path d="M557.2600000000001,212 L563.2600000000001,212 L577.34,194 L571.34,194 Z" fill="url(#w-sage)"/><path d="M599.0600000000001,212 L605.0600000000001,212 L619.14,194 L613.14,194 Z" fill="url(#w-indigo)"/><path d="M640.86,212 L646.86,212 L660.9399999999999,194 L654.9399999999999,194 Z" fill="url(#w-ochre)"/><path d="M682.66,212 L688.66,212 L702.7399999999999,194 L696.7399999999999,194 Z" fill="url(#w-green)"/><path d="M724.4599999999999,212 L730.4599999999999,212 L744.5399999999998,194 L738.5399999999998,194 Z" fill="url(#w-rust)"/><path d="M766.2599999999999,212 L772.2599999999999,212 L786.3399999999998,194 L780.3399999999998,194 Z" fill="url(#w-terracotta)"/><path d="M808.0599999999998,212 L814.0599999999998,212 L828.1399999999998,194 L822.1399999999998,194 Z" fill="url(#w-sage)"/><path d="M0,193H840M0,213H840" class="st" stroke="#2b3242" stroke-width="1.2"/>
+  <text x="28" y="62" class="c" font-size="17" letter-spacing="2.5" text-anchor="start"><tspan fill="#2b3242">ANNO</tspan> <tspan fill="#8c3b2a">DOMINI</tspan> <tspan fill="#2b3242">MMXXVI</tspan></text>
+<text x="812" y="62" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">Here the year's works are counted · 1 Jan – Dec 2</text>
+
+<text x="93.33333333333333" y="100" class="c" font-size="10.5" letter-spacing="1.6" fill="#8c3b2a" text-anchor="middle">OPERA</text>
+<text x="93.33333333333333" y="144" class="c" font-size="34" fill="#a65a3a" text-anchor="middle">1,025</text>
+<text x="93.33333333333333" y="166" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">contributions</text><path d="M158.66666666666666,86 V172" class="st" stroke="#c7b08a" stroke-width="1.6"/>
+<text x="224" y="100" class="c" font-size="10.5" letter-spacing="1.6" fill="#8c3b2a" text-anchor="middle">COMMISSA</text>
+<text x="224" y="144" class="c" font-size="34" fill="#2b3242" text-anchor="middle">126</text>
+<text x="224" y="166" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">commits</text><path d="M289.3333333333333,86 V172" class="st" stroke="#c7b08a" stroke-width="1.6"/>
+<text x="354.66666666666663" y="100" class="c" font-size="10.5" letter-spacing="1.6" fill="#8c3b2a" text-anchor="middle">PETITIONES</text>
+<text x="354.66666666666663" y="144" class="c" font-size="34" fill="#2b3242" text-anchor="middle">1</text>
+<text x="354.66666666666663" y="166" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">pull requests opened</text><path d="M420,86 V172" class="st" stroke="#c7b08a" stroke-width="1.6"/>
+<text x="485.3333333333333" y="100" class="c" font-size="10.5" letter-spacing="1.6" fill="#8c3b2a" text-anchor="middle">ACCEPTAE</text>
+<text x="485.3333333333333" y="144" class="c" font-size="34" fill="#2b3242" text-anchor="middle">1</text>
+<text x="485.3333333333333" y="166" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">pull requests merged</text><path d="M550.6666666666666,86 V172" class="st" stroke="#c7b08a" stroke-width="1.6"/>
+<text x="616" y="100" class="c" font-size="10.5" letter-spacing="1.6" fill="#8c3b2a" text-anchor="middle">RECENSIONES</text>
+<text x="616" y="144" class="c" font-size="34" fill="#2b3242" text-anchor="middle">0</text>
+<text x="616" y="166" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">reviews given</text><path d="M681.3333333333333,86 V172" class="st" stroke="#c7b08a" stroke-width="1.6"/>
+<text x="746.6666666666666" y="100" class="c" font-size="10.5" letter-spacing="1.6" fill="#8c3b2a" text-anchor="middle">STELLAE</text>
+<text x="746.6666666666666" y="144" class="c" font-size="34" fill="#2b3242" text-anchor="middle">2</text>
+<text x="746.6666666666666" y="166" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">stars, all time</text>
+</g>
+<rect x=".5" y=".5" width="839" height="219" rx="4" fill="none" stroke="#bfae86"/>
+</svg>

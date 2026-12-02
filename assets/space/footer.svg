@@ -26,7 +26,7 @@
 </defs>
 <ellipse cx="420" cy="760" rx="760" ry="700" fill="url(#atmo)"/>
 <ellipse cx="420" cy="770" rx="700" ry="690" fill="url(#ground)"/>
-<text x="420" y="50" class="mono" font-size="11" letter-spacing="4" fill="#8d96c4" text-anchor="middle">THANKS FOR VISITING</text>
+<text x="420" y="50" class="mono" font-size="11" letter-spacing="4" fill="#8d96c4" text-anchor="middle">END OF TRANSMISSION  ·  THANKS FOR VISITING</text>
 </g>
 <rect x=".5" y=".5" width="839" height="109" rx="14" fill="none" stroke="#232b63"/>
 <path d="M8,22 V8 H22" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/><path d="M832,22 V8 H818" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/><path d="M8,88 V102 H22" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/><path d="M832,88 V102 H818" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/>
