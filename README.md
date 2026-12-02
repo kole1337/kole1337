@@ -10,13 +10,13 @@
 
 </div>
 
-### 🛰️ Mission brief
+### ABOUT ME
 
 Hey, I'm Nikola 👋 I'm a software engineer pursuing an **MSc in Cyber Security** at the University of Southampton, where I also graduated with a 2:1 BEng in Software Engineering. By day I lead development at **OCG**; the rest of the time I'm building **Stazh.bg**.
 
 <img src="./assets/space/positions.svg" width="100%" alt="Active missions: MSc Cyber Security at the University of Southampton; Lead Developer Engineer at OCG; Founder of Stazh.bg" />
 
-### 📡 Flight log
+### STATS THIS YEAR
 
 <img src="./assets/space/overview.svg" width="100%" alt="This year's contributions, commits, pull requests opened and merged, reviews and stars" />
 
@@ -27,7 +27,7 @@ Hey, I'm Nikola 👋 I'm a software engineer pursuing an **MSc in Cyber Security
 
 <img src="./assets/space/activity.svg" width="100%" alt="Contribution star map: one star per day this year" />
 
-### 🧰 Tools on board
+### SKILLS
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react" />
@@ -49,13 +49,13 @@ Hey, I'm Nikola 👋 I'm a software engineer pursuing an **MSc in Cyber Security
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="40" alt="aftereffects" />
 </p>
 
-### 📚 Ship's library
+### CURRENTLY READING
 
 - *Vietnam: Anatomy of War, 1940–1975* — Gabriel Kolko
 - *The Lord of the Rings* — J.R.R. Tolkien
 - *The Four Agreements* — Don Miguel Ruiz
 
-### 🎯 Final destination
+### FINAL DESTINATION
 
 A cabin in the woods. 🌲 Far from the launch pad.
 
