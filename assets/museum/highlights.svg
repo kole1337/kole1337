@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Highlights of 2026: current streak 3 days, longest streak 14 days, busiest day 71, favourite weekday Monday, active days 107 / 336, top repo 68 commits">
-<title>Highlights of 2026: current streak 3 days, longest streak 14 days, busiest day 71, favourite weekday Monday, active days 107 / 336, top repo 68 commits</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Highlights of 2026: current streak 3 days, longest streak 14 days, busiest day 71, favourite weekday Monday, active days 107 / 336, top repo 562 commits">
+<title>Highlights of 2026: current streak 3 days, longest streak 14 days, busiest day 71, favourite weekday Monday, active days 107 / 336, top repo 562 commits</title>
 <style>
 .d{font-family:'Didot','Bodoni 72','Bodoni MT','Playfair Display',Georgia,'Times New Roman',serif}
 .t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif}
@@ -34,7 +34,7 @@
 <text x="388" y="248" class="d" font-size="20" fill="#1f1c18" text-anchor="end">107 / 336</text>
 <line x1="54" y1="263" x2="388" y2="263" stroke="#d8cfbf" stroke-width=".8"/><text x="24" y="283" class="d" font-size="13" fill="#b08d57">VI.</text>
 <text x="54" y="274" class="sc" font-size="9" fill="#7d5f30">TOP REPO</text>
-<text x="54" y="291" class="t" font-size="12" font-style="italic" fill="#3d372f">WankaIbrahim/simplefinance</text>
-<text x="388" y="286" class="d" font-size="20" fill="#1f1c18" text-anchor="end">68 commits</text>
+<text x="54" y="291" class="t" font-size="12" font-style="italic" fill="#3d372f">A private repo</text>
+<text x="388" y="286" class="d" font-size="20" fill="#1f1c18" text-anchor="end">562 commits</text>
 
 </svg>
