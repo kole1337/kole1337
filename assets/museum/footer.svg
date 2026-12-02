@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="100" viewBox="0 0 840 100" role="img" aria-label="Thank you for visiting">
+<title>Thank you for visiting</title>
+<style>
+.d{font-family:'Didot','Bodoni 72','Bodoni MT','Playfair Display',Georgia,'Times New Roman',serif}
+.t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif}
+.sc{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif;letter-spacing:2.6px}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:.8}}
+.spot{animation:glow 6s ease-in-out infinite}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x=".5" y=".5" width="839" height="99" rx="3" fill="#fbf8f2" stroke="#d8cfbf"/>
+<rect x="6.5" y="6.5" width="827" height="87" rx="1" fill="none" stroke="#b08d57" stroke-width=".8"/>
+<line x1="250" y1="40" x2="405" y2="40" stroke="#b08d57"/><line x1="435" y1="40" x2="590" y2="40" stroke="#b08d57"/>
+<rect x="414" y="34" width="12" height="12" transform="rotate(45 420 40)" fill="#b08d57"/>
+<text x="420" y="70" class="t" font-size="14" font-style="italic" fill="#1f1c18" text-anchor="middle">Thank you for visiting. Please exit through the gift shop.</text>
+</svg>

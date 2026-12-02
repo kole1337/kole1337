@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="110" viewBox="0 0 840 110" role="img" aria-label="End of transmission">
+<title>End of transmission</title>
+<style>
+.mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+.sans{font-family:'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+.tw1{animation:twinkle 3.2s ease-in-out infinite}
+.tw2{animation:twinkle 4.6s ease-in-out infinite 1.1s}
+.tw3{animation:twinkle 5.8s ease-in-out infinite 2.3s}
+@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:.15}}
+.blink{animation:blink 1.6s steps(1) infinite}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+  <radialGradient id="ftr-bg" cx="78%" cy="18%" r="95%">
+    <stop offset="0" stop-color="#1b1652"/><stop offset=".55" stop-color="#0d1236"/><stop offset="1" stop-color="#05060f"/>
+  </radialGradient>
+  <clipPath id="ftr-clip"><rect width="840" height="110" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#ftr-clip)">
+  <rect width="840" height="110" fill="url(#ftr-bg)"/>
+  <circle cx="2.7" cy="15.5" r="0.51" fill="#fff" opacity="0.43"/><circle cx="386.0" cy="0.7" r="0.51" fill="#fff" opacity="0.51"/><circle cx="785.3" cy="92.9" r="0.87" fill="#fff" opacity="0.83"/><circle cx="839.1" cy="15.9" r="0.39" fill="#fff" opacity="0.79" class="tw2"/><circle cx="383.2" cy="104.1" r="1.02" fill="#fff" opacity="0.76"/><circle cx="129.2" cy="20.2" r="0.35" fill="#fff" opacity="0.42"/><circle cx="779.5" cy="3.4" r="0.44" fill="#fff" opacity="0.48"/><circle cx="492.2" cy="64.9" r="0.60" fill="#fff" opacity="0.61"/><circle cx="798.3" cy="105.0" r="0.58" fill="#fff" opacity="0.38"/><circle cx="151.6" cy="46.4" r="0.44" fill="#fff" opacity="0.44"/><circle cx="3.1" cy="6.7" r="0.35" fill="#fff" opacity="0.34"/><circle cx="464.5" cy="71.8" r="0.56" fill="#fff" opacity="0.53"/><circle cx="694.9" cy="64.0" r="1.01" fill="#fff" opacity="0.61"/><circle cx="438.8" cy="72.2" r="1.02" fill="#fff" opacity="0.73"/><circle cx="162.5" cy="103.5" r="0.45" fill="#fff" opacity="0.26"/><circle cx="131.0" cy="25.7" r="0.82" fill="#fff" opacity="0.35"/><circle cx="544.0" cy="45.2" r="0.41" fill="#fff" opacity="0.71"/><circle cx="365.2" cy="7.3" r="0.92" fill="#fff" opacity="0.84"/><circle cx="633.4" cy="89.1" r="0.59" fill="#fff" opacity="0.74"/><circle cx="403.7" cy="106.7" r="0.94" fill="#fff" opacity="0.74" class="tw1"/><circle cx="28.4" cy="4.9" r="0.38" fill="#fff" opacity="0.82"/><circle cx="297.1" cy="101.0" r="0.61" fill="#fff" opacity="0.83"/><circle cx="43.6" cy="94.4" r="0.65" fill="#fff" opacity="0.36"/><circle cx="799.4" cy="81.7" r="0.85" fill="#fff" opacity="0.71"/><circle cx="177.9" cy="41.2" r="0.99" fill="#fff" opacity="0.71"/><circle cx="776.1" cy="9.0" r="0.53" fill="#fff" opacity="0.46"/><circle cx="617.7" cy="29.0" r="1.00" fill="#fff" opacity="0.63"/><circle cx="506.8" cy="24.6" r="0.79" fill="#fff" opacity="0.49"/><circle cx="573.8" cy="93.9" r="0.50" fill="#fff" opacity="0.34"/><circle cx="184.0" cy="94.5" r="0.59" fill="#fff" opacity="0.53"/><circle cx="769.8" cy="77.2" r="1.08" fill="#fff" opacity="0.38"/><circle cx="89.5" cy="15.4" r="0.65" fill="#fff" opacity="0.33"/><circle cx="237.7" cy="12.4" r="0.67" fill="#fff" opacity="0.42"/><circle cx="316.3" cy="86.3" r="0.91" fill="#fff" opacity="0.25"/><circle cx="200.0" cy="58.1" r="0.87" fill="#fff" opacity="0.61"/><circle cx="490.7" cy="43.3" r="1.06" fill="#fff" opacity="0.37"/>
+  <defs>
+  <radialGradient id="atmo" cx="50%" cy="100%" r="70%"><stop offset=".86" stop-color="#3ee8ff" stop-opacity="0"/><stop offset=".93" stop-color="#3ee8ff" stop-opacity=".45"/><stop offset="1" stop-color="#3ee8ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1f7a"/><stop offset="1" stop-color="#05060f"/></linearGradient>
+</defs>
+<ellipse cx="420" cy="760" rx="760" ry="700" fill="url(#atmo)"/>
+<ellipse cx="420" cy="770" rx="700" ry="690" fill="url(#ground)"/>
+<text x="420" y="50" class="mono" font-size="11" letter-spacing="4" fill="#8d96c4" text-anchor="middle">END OF TRANSMISSION  ·  THANKS FOR VISITING</text>
+</g>
+<rect x=".5" y=".5" width="839" height="109" rx="14" fill="none" stroke="#232b63"/>
+<path d="M8,22 V8 H22" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/><path d="M832,22 V8 H818" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/><path d="M8,88 V102 H22" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/><path d="M832,88 V102 H818" fill="none" stroke="#3ee8ff" stroke-width="1.5" opacity=".8"/>
+</svg>

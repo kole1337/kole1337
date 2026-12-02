@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="120" viewBox="0 0 840 120" role="img" aria-label="Finis">
+<title>Finis</title>
+<style>
+.c{font-family:'Trajan Pro','Cinzel','Optima','Iowan Old Style',Georgia,'Times New Roman',serif;font-weight:600}
+.t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,serif}
+.st{stroke-dasharray:3.2 1.4;stroke-linecap:round;fill:none}
+@keyframes crawl{to{stroke-dashoffset:-23}}
+.crawl{animation:crawl 3s linear infinite}
+@keyframes flutter{0%,100%{transform:skewY(0)}50%{transform:skewY(-6deg)}}
+@keyframes spark{0%,100%{opacity:0}40%,60%{opacity:1}}
+@keyframes shine{0%,100%{opacity:.75}50%{opacity:1}}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs>
+<pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="4" fill="#ece2c8"/><path d="M0,.5H4M.5,0V4" stroke="#d8cba8" stroke-width=".6"/>
+</pattern>
+<pattern id="w-terracotta" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+  <rect width="3.2" height="3.2" fill="#a65a3a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#81462d" stroke-width="1"/>
+</pattern>
+<pattern id="w-rust" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+  <rect width="3.2" height="3.2" fill="#8c3b2a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#6d2e21" stroke-width="1"/>
+</pattern>
+<pattern id="w-ochre" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(60)">
+  <rect width="3.2" height="3.2" fill="#c9a14a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#9d7e3a" stroke-width="1"/>
+</pattern>
+<pattern id="w-buff" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)">
+  <rect width="3.2" height="3.2" fill="#c7b08a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#9b896c" stroke-width="1"/>
+</pattern>
+<pattern id="w-sage" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+  <rect width="3.2" height="3.2" fill="#7c8a55"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#616c42" stroke-width="1"/>
+</pattern>
+<pattern id="w-green" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+  <rect width="3.2" height="3.2" fill="#3f5233"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#314028" stroke-width="1"/>
+</pattern>
+<pattern id="w-indigo" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(50)">
+  <rect width="3.2" height="3.2" fill="#3f5a7a"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#31465f" stroke-width="1"/>
+</pattern>
+<pattern id="w-ink" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+  <rect width="3.2" height="3.2" fill="#2b3242"/><line x1="0" y1="1.6" x2="3.2" y2="1.6" stroke="#222733" stroke-width="1"/>
+</pattern>
+</defs>
+<clipPath id="fc"><rect width="840" height="120" rx="4"/></clipPath>
+<g clip-path="url(#fc)">
+  <rect width="840" height="120" fill="url(#weave)"/>
+  <rect x="0" y="6" width="840" height="18" fill="url(#weave)"/><path d="M11.339999999999998,22 L17.339999999999996,22 L28.86,8 L22.86,8 Z" fill="url(#w-terracotta)"/><path d="M45.54,22 L51.54,22 L63.059999999999995,8 L57.059999999999995,8 Z" fill="url(#w-sage)"/><path d="M79.74,22 L85.74,22 L97.26,8 L91.26,8 Z" fill="url(#w-indigo)"/><path d="M113.93999999999998,22 L119.93999999999998,22 L131.45999999999998,8 L125.46,8 Z" fill="url(#w-ochre)"/><path d="M148.14,22 L154.14,22 L165.65999999999997,8 L159.65999999999997,8 Z" fill="url(#w-green)"/><path d="M182.33999999999997,22 L188.33999999999997,22 L199.85999999999996,8 L193.85999999999996,8 Z" fill="url(#w-rust)"/><path d="M216.53999999999996,22 L222.53999999999996,22 L234.05999999999995,8 L228.05999999999995,8 Z" fill="url(#w-terracotta)"/><path d="M250.73999999999995,22 L256.73999999999995,22 L268.25999999999993,8 L262.25999999999993,8 Z" fill="url(#w-sage)"/><path d="M284.93999999999994,22 L290.93999999999994,22 L302.4599999999999,8 L296.4599999999999,8 Z" fill="url(#w-indigo)"/><path d="M319.13999999999993,22 L325.13999999999993,22 L336.6599999999999,8 L330.6599999999999,8 Z" fill="url(#w-ochre)"/><path d="M353.3399999999999,22 L359.3399999999999,22 L370.8599999999999,8 L364.8599999999999,8 Z" fill="url(#w-green)"/><path d="M387.5399999999999,22 L393.5399999999999,22 L405.0599999999999,8 L399.0599999999999,8 Z" fill="url(#w-rust)"/><path d="M421.7399999999999,22 L427.7399999999999,22 L439.2599999999999,8 L433.2599999999999,8 Z" fill="url(#w-terracotta)"/><path d="M455.9399999999999,22 L461.9399999999999,22 L473.45999999999987,8 L467.45999999999987,8 Z" fill="url(#w-sage)"/><path d="M490.1399999999999,22 L496.1399999999999,22 L507.65999999999985,8 L501.65999999999985,8 Z" fill="url(#w-indigo)"/><path d="M524.3399999999999,22 L530.3399999999999,22 L541.8599999999999,8 L535.8599999999999,8 Z" fill="url(#w-ochre)"/><path d="M558.54,22 L564.54,22 L576.06,8 L570.06,8 Z" fill="url(#w-green)"/><path d="M592.74,22 L598.74,22 L610.26,8 L604.26,8 Z" fill="url(#w-rust)"/><path d="M626.94,22 L632.94,22 L644.46,8 L638.46,8 Z" fill="url(#w-terracotta)"/><path d="M661.1400000000001,22 L667.1400000000001,22 L678.6600000000001,8 L672.6600000000001,8 Z" fill="url(#w-sage)"/><path d="M695.3400000000001,22 L701.3400000000001,22 L712.8600000000001,8 L706.8600000000001,8 Z" fill="url(#w-indigo)"/><path d="M729.5400000000002,22 L735.5400000000002,22 L747.0600000000002,8 L741.0600000000002,8 Z" fill="url(#w-ochre)"/><path d="M763.7400000000002,22 L769.7400000000002,22 L781.2600000000002,8 L775.2600000000002,8 Z" fill="url(#w-green)"/><path d="M797.9400000000003,22 L803.9400000000003,22 L815.4600000000003,8 L809.4600000000003,8 Z" fill="url(#w-rust)"/><path d="M0,7H840M0,23H840" class="st" stroke="#2b3242" stroke-width="1.2"/>
+  <rect x="0" y="96" width="840" height="18" fill="url(#weave)"/><path d="M11.339999999999998,112 L17.339999999999996,112 L28.86,98 L22.86,98 Z" fill="url(#w-terracotta)"/><path d="M45.54,112 L51.54,112 L63.059999999999995,98 L57.059999999999995,98 Z" fill="url(#w-sage)"/><path d="M79.74,112 L85.74,112 L97.26,98 L91.26,98 Z" fill="url(#w-indigo)"/><path d="M113.93999999999998,112 L119.93999999999998,112 L131.45999999999998,98 L125.46,98 Z" fill="url(#w-ochre)"/><path d="M148.14,112 L154.14,112 L165.65999999999997,98 L159.65999999999997,98 Z" fill="url(#w-green)"/><path d="M182.33999999999997,112 L188.33999999999997,112 L199.85999999999996,98 L193.85999999999996,98 Z" fill="url(#w-rust)"/><path d="M216.53999999999996,112 L222.53999999999996,112 L234.05999999999995,98 L228.05999999999995,98 Z" fill="url(#w-terracotta)"/><path d="M250.73999999999995,112 L256.73999999999995,112 L268.25999999999993,98 L262.25999999999993,98 Z" fill="url(#w-sage)"/><path d="M284.93999999999994,112 L290.93999999999994,112 L302.4599999999999,98 L296.4599999999999,98 Z" fill="url(#w-indigo)"/><path d="M319.13999999999993,112 L325.13999999999993,112 L336.6599999999999,98 L330.6599999999999,98 Z" fill="url(#w-ochre)"/><path d="M353.3399999999999,112 L359.3399999999999,112 L370.8599999999999,98 L364.8599999999999,98 Z" fill="url(#w-green)"/><path d="M387.5399999999999,112 L393.5399999999999,112 L405.0599999999999,98 L399.0599999999999,98 Z" fill="url(#w-rust)"/><path d="M421.7399999999999,112 L427.7399999999999,112 L439.2599999999999,98 L433.2599999999999,98 Z" fill="url(#w-terracotta)"/><path d="M455.9399999999999,112 L461.9399999999999,112 L473.45999999999987,98 L467.45999999999987,98 Z" fill="url(#w-sage)"/><path d="M490.1399999999999,112 L496.1399999999999,112 L507.65999999999985,98 L501.65999999999985,98 Z" fill="url(#w-indigo)"/><path d="M524.3399999999999,112 L530.3399999999999,112 L541.8599999999999,98 L535.8599999999999,98 Z" fill="url(#w-ochre)"/><path d="M558.54,112 L564.54,112 L576.06,98 L570.06,98 Z" fill="url(#w-green)"/><path d="M592.74,112 L598.74,112 L610.26,98 L604.26,98 Z" fill="url(#w-rust)"/><path d="M626.94,112 L632.94,112 L644.46,98 L638.46,98 Z" fill="url(#w-terracotta)"/><path d="M661.1400000000001,112 L667.1400000000001,112 L678.6600000000001,98 L672.6600000000001,98 Z" fill="url(#w-sage)"/><path d="M695.3400000000001,112 L701.3400000000001,112 L712.8600000000001,98 L706.8600000000001,98 Z" fill="url(#w-indigo)"/><path d="M729.5400000000002,112 L735.5400000000002,112 L747.0600000000002,98 L741.0600000000002,98 Z" fill="url(#w-ochre)"/><path d="M763.7400000000002,112 L769.7400000000002,112 L781.2600000000002,98 L775.2600000000002,98 Z" fill="url(#w-green)"/><path d="M797.9400000000003,112 L803.9400000000003,112 L815.4600000000003,98 L809.4600000000003,98 Z" fill="url(#w-rust)"/><path d="M0,97H840M0,113H840" class="st" stroke="#2b3242" stroke-width="1.2"/>
+  <g transform="translate(330,64) scale(1,1)">
+  <path d="M-9,2 Q-3,-6 5,-3 L9,-7 L10,-4 L7,-1 Q5,5 -3,5 L-10,8 Z" fill="url(#w-terracotta)" stroke="#2b3242" stroke-width=".8"/>
+  <path d="M-1,5 L-2,9 M2,5 L3,9" stroke="#2b3242" stroke-width=".9"/></g><g transform="translate(360,66)" fill="url(#w-sage)" stroke="#2b3242" stroke-width=".7">
+  <ellipse cx="0" cy="-3" rx="2.6" ry="5.5"/><ellipse cx="-4" cy="3" rx="2.4" ry="4.6" transform="rotate(-50 -4 3)"/><ellipse cx="4" cy="3" rx="2.4" ry="4.6" transform="rotate(50 4 3)"/></g><g transform="translate(480,66)" fill="url(#w-sage)" stroke="#2b3242" stroke-width=".7">
+  <ellipse cx="0" cy="-3" rx="2.6" ry="5.5"/><ellipse cx="-4" cy="3" rx="2.4" ry="4.6" transform="rotate(-50 -4 3)"/><ellipse cx="4" cy="3" rx="2.4" ry="4.6" transform="rotate(50 4 3)"/></g><g transform="translate(510,64) scale(-1,1)">
+  <path d="M-9,2 Q-3,-6 5,-3 L9,-7 L10,-4 L7,-1 Q5,5 -3,5 L-10,8 Z" fill="url(#w-indigo)" stroke="#2b3242" stroke-width=".8"/>
+  <path d="M-1,5 L-2,9 M2,5 L3,9" stroke="#2b3242" stroke-width=".9"/></g>
+<text x="420" y="72" class="c" font-size="22" letter-spacing="6" text-anchor="middle"><tspan fill="#2b3242">FINIS</tspan></text>
+<text x="420" y="90" class="t" font-size="11" font-style="italic" fill="#6b5a3e" text-anchor="middle">here the tapestry ends · thank you for reading</text>
+</g>
+<rect x=".5" y=".5" width="839" height="119" rx="4" fill="none" stroke="#bfae86"/>
+</svg>

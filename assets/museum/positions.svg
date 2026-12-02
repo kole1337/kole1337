@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="Current positions: MSc Cyber Security at University of Southampton; Lead Developer Engineer at OCG; Founder at Stazh.bg">
+<title>Current positions: MSc Cyber Security at University of Southampton; Lead Developer Engineer at OCG; Founder at Stazh.bg</title>
+<style>
+.d{font-family:'Didot','Bodoni 72','Bodoni MT','Playfair Display',Georgia,'Times New Roman',serif}
+.t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif}
+.sc{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif;letter-spacing:2.6px}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:.8}}
+.spot{animation:glow 6s ease-in-out infinite}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x=".5" y=".5" width="839" height="269" rx="3" fill="#fbf8f2" stroke="#d8cfbf"/>
+<rect x="6.5" y="6.5" width="827" height="257" rx="1" fill="none" stroke="#b08d57" stroke-width=".8"/>
+
+<text x="28" y="40" class="d" font-size="21" fill="#1f1c18" text-anchor="start">Now on View</text>
+<text x="28" y="58" class="sc" font-size="9.5" fill="#7d5f30" text-anchor="start">CURRENT APPOINTMENTS</text><text x="812" y="40" class="t" font-size="12" font-style="italic" fill="#6f675c" text-anchor="end">Three galleries · free admission</text><rect x="31" y="80" width="248" height="166" fill="#d9cfbd" opacity=".55"/>
+<rect x="28" y="76" width="248" height="166" fill="#fffdf8" stroke="#d8cfbf"/>
+<text x="48" y="102" class="sc" font-size="9.5" fill="#7d5f30">GALLERY I</text>
+<text x="48" y="130" class="d" font-size="19.5" fill="#1f1c18">MSc Cyber Security</text>
+<text x="48" y="152" class="t" font-size="13.5" font-style="italic" fill="#3d372f">University of Southampton, ongoing</text>
+<text x="48" y="172" class="t" font-size="11.5" fill="#6f675c">Postgraduate study</text>
+<line x1="48" y1="212" x2="256" y2="212" stroke="#d8cfbf"/>
+<text x="48" y="229" class="t" font-size="9.5" fill="#6f675c">Acc. no. 2026.01</text>
+<circle cx="151.4" cy="226" r="3" fill="#24324a"/>
+<text x="256" y="229" class="sc" font-size="9" letter-spacing="1.6" fill="#1f1c18" text-anchor="end">IN PROGRESS</text><rect x="299" y="80" width="248" height="166" fill="#d9cfbd" opacity=".55"/>
+<rect x="296" y="76" width="248" height="166" fill="#fffdf8" stroke="#d8cfbf"/>
+<text x="316" y="102" class="sc" font-size="9.5" fill="#7d5f30">GALLERY II</text>
+<text x="316" y="130" class="d" font-size="19.5" fill="#1f1c18">Lead Developer</text><text x="316" y="152" class="d" font-size="19.5" fill="#1f1c18">Engineer</text>
+<text x="316" y="174" class="t" font-size="13.5" font-style="italic" fill="#3d372f">OCG, ongoing</text>
+<text x="316" y="194" class="t" font-size="11.5" fill="#6f675c">Leading the build</text>
+<line x1="316" y1="212" x2="524" y2="212" stroke="#d8cfbf"/>
+<text x="316" y="229" class="t" font-size="9.5" fill="#6f675c">Acc. no. 2026.02</text>
+<circle cx="462.4" cy="226" r="3" fill="#7a2e2a"/>
+<text x="524" y="229" class="sc" font-size="9" letter-spacing="1.6" fill="#1f1c18" text-anchor="end">ACTIVE</text><rect x="567" y="80" width="248" height="166" fill="#d9cfbd" opacity=".55"/>
+<rect x="564" y="76" width="248" height="166" fill="#fffdf8" stroke="#d8cfbf"/>
+<text x="584" y="102" class="sc" font-size="9.5" fill="#7d5f30">GALLERY III</text>
+<text x="584" y="130" class="d" font-size="19.5" fill="#1f1c18">Founder</text>
+<text x="584" y="152" class="t" font-size="13.5" font-style="italic" fill="#3d372f">Stazh.bg, ongoing</text>
+<text x="584" y="172" class="t" font-size="11.5" fill="#6f675c">Building from zero</text>
+<line x1="584" y1="212" x2="792" y2="212" stroke="#d8cfbf"/>
+<text x="584" y="229" class="t" font-size="9.5" fill="#6f675c">Acc. no. 2026.03</text>
+<circle cx="713.2" cy="226" r="3" fill="#c08a2e"/>
+<text x="792" y="229" class="sc" font-size="9" letter-spacing="1.6" fill="#1f1c18" text-anchor="end">LAUNCHED</text>
+</svg>
