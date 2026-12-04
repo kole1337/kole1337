@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Languages pushed in 2026: Python 41.7%, TypeScript 37.8%, JavaScript 11.3%, EJS 2.9%, CSS 2.2%, Other 4.1%">
-<title>Languages pushed in 2026: Python 41.7%, TypeScript 37.8%, JavaScript 11.3%, EJS 2.9%, CSS 2.2%, Other 4.1%</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Languages pushed in 2026: Python 41.7%, TypeScript 37.5%, JavaScript 11.6%, EJS 2.9%, CSS 2.2%, Other 4.2%">
+<title>Languages pushed in 2026: Python 41.7%, TypeScript 37.5%, JavaScript 11.6%, EJS 2.9%, CSS 2.2%, Other 4.2%</title>
 <style>
 .c{font-family:'Trajan Pro','Cinzel','Optima','Iowan Old Style',Georgia,'Times New Roman',serif;font-weight:600}
 .t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,serif}
@@ -49,21 +49,21 @@
 <text x="388" y="104" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">41.7%</text>
 <rect x="24" y="110" width="290.0" height="11" rx="2" fill="url(#w-terracotta)"/>
 <path d="M24,110.5 h290.0 M24,120.5 h290.0" class="st" stroke="#643623" stroke-width="1"/><text x="24" y="135" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">TYPESCRIPT</text>
-<text x="388" y="135" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">37.8%</text>
-<rect x="24" y="141" width="262.7" height="11" rx="2" fill="url(#w-indigo)"/>
-<path d="M24,141.5 h262.7 M24,151.5 h262.7" class="st" stroke="#263649" stroke-width="1"/><text x="24" y="166" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">JAVASCRIPT</text>
-<text x="388" y="166" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">11.3%</text>
-<rect x="24" y="172" width="78.5" height="11" rx="2" fill="url(#w-ochre)"/>
-<path d="M24,172.5 h78.5 M24,182.5 h78.5" class="st" stroke="#79612c" stroke-width="1"/><text x="24" y="197" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">EJS</text>
+<text x="388" y="135" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">37.5%</text>
+<rect x="24" y="141" width="261.1" height="11" rx="2" fill="url(#w-indigo)"/>
+<path d="M24,141.5 h261.1 M24,151.5 h261.1" class="st" stroke="#263649" stroke-width="1"/><text x="24" y="166" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">JAVASCRIPT</text>
+<text x="388" y="166" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">11.6%</text>
+<rect x="24" y="172" width="80.8" height="11" rx="2" fill="url(#w-ochre)"/>
+<path d="M24,172.5 h80.8 M24,182.5 h80.8" class="st" stroke="#79612c" stroke-width="1"/><text x="24" y="197" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">EJS</text>
 <text x="388" y="197" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">2.9%</text>
 <rect x="24" y="203" width="20.0" height="11" rx="2" fill="url(#w-sage)"/>
 <path d="M24,203.5 h20.0 M24,213.5 h20.0" class="st" stroke="#4a5333" stroke-width="1"/><text x="24" y="228" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">CSS</text>
 <text x="388" y="228" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">2.2%</text>
-<rect x="24" y="234" width="15.2" height="11" rx="2" fill="url(#w-rust)"/>
-<path d="M24,234.5 h15.2 M24,244.5 h15.2" class="st" stroke="#542319" stroke-width="1"/><text x="24" y="259" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">OTHER</text>
-<text x="388" y="259" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">4.1%</text>
-<rect x="24" y="265" width="28.7" height="11" rx="2" fill="url(#w-green)"/>
-<path d="M24,265.5 h28.7 M24,275.5 h28.7" class="st" stroke="#26311f" stroke-width="1"/>
+<rect x="24" y="234" width="15.1" height="11" rx="2" fill="url(#w-rust)"/>
+<path d="M24,234.5 h15.1 M24,244.5 h15.1" class="st" stroke="#542319" stroke-width="1"/><text x="24" y="259" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">OTHER</text>
+<text x="388" y="259" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">4.2%</text>
+<rect x="24" y="265" width="29.1" height="11" rx="2" fill="url(#w-green)"/>
+<path d="M24,265.5 h29.1 M24,275.5 h29.1" class="st" stroke="#26311f" stroke-width="1"/>
 </g>
 <rect x=".5" y=".5" width="411" height="319" rx="4" fill="none" stroke="#bfae86"/>
 </svg>
