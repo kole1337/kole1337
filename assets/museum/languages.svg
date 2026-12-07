@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Languages pushed in 2026: Python 41.6%, TypeScript 39.6%, JavaScript 10.4%, EJS 2.6%, CSS 1.9%, Other 3.9%">
-<title>Languages pushed in 2026: Python 41.6%, TypeScript 39.6%, JavaScript 10.4%, EJS 2.6%, CSS 1.9%, Other 3.9%</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Languages pushed in 2026: Python 41.9%, TypeScript 40.0%, JavaScript 10.0%, EJS 2.5%, CSS 1.9%, Other 3.9%">
+<title>Languages pushed in 2026: Python 41.9%, TypeScript 40.0%, JavaScript 10.0%, EJS 2.5%, CSS 1.9%, Other 3.9%</title>
 <style>
 .d{font-family:'Didot','Bodoni 72','Bodoni MT','Playfair Display',Georgia,'Times New Roman',serif}
 .t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif}
@@ -16,19 +16,19 @@
 <rect x="24" y="74" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
 <rect x="30" y="80" width="100" height="58" fill="#3572A5"/>
 <text x="32" y="156" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">Python</text>
-<text x="32" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">41.6% of the canvas</text><rect x="152" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<text x="32" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">41.9% of the canvas</text><rect x="152" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
 <rect x="150" y="74" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
 <rect x="156" y="80" width="100" height="58" fill="#3178c6"/>
 <text x="158" y="156" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">TypeScript</text>
-<text x="158" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">39.6% of the canvas</text><rect x="278" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<text x="158" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">40.0% of the canvas</text><rect x="278" y="77" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
 <rect x="276" y="74" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
 <rect x="282" y="80" width="100" height="58" fill="#f1e05a"/>
 <text x="284" y="156" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">JavaScript</text>
-<text x="284" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">10.4% of the canvas</text><rect x="26" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<text x="284" y="170" class="t" font-size="11" font-style="italic" fill="#6f675c">10.0% of the canvas</text><rect x="26" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
 <rect x="24" y="190" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
 <rect x="30" y="196" width="100" height="58" fill="#a91e50"/>
 <text x="32" y="272" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">EJS</text>
-<text x="32" y="286" class="t" font-size="11" font-style="italic" fill="#6f675c">2.6% of the canvas</text><rect x="152" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
+<text x="32" y="286" class="t" font-size="11" font-style="italic" fill="#6f675c">2.5% of the canvas</text><rect x="152" y="193" width="112" height="104" fill="#d9cfbd" opacity=".5"/>
 <rect x="150" y="190" width="112" height="104" fill="#fffdf8" stroke="#d8cfbf"/>
 <rect x="156" y="196" width="100" height="58" fill="#663399"/>
 <text x="158" y="272" class="t" font-size="12.5" font-weight="bold" fill="#1f1c18">CSS</text>
