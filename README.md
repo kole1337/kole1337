@@ -12,7 +12,7 @@
 
 ### ABOUT ME
 
-Hey, I'm Nikola 👋 I'm a software engineer pursuing an **MSc in Cyber Security** at the University of Southampton, where I also graduated with a 2:1 BEng in Software Engineering. By day I lead development at **OCG**; the rest of the time I'm building **Stazh.bg**.
+Hey, I'm Nikola 👋 I'm a software engineer pursuing an **MSc in Cyber Security** at the University of Southampton, where I also graduated with a 2:1 BEng in Software Engineering. I currently work as a Lead Developer for **OCG** and am building **Stazh.bg**.
 
 <img src="./assets/space/positions.svg" width="100%" alt="Active missions: MSc Cyber Security at the University of Southampton; Lead Developer Engineer at OCG; Founder of Stazh.bg" />
 
@@ -53,10 +53,10 @@ Hey, I'm Nikola 👋 I'm a software engineer pursuing an **MSc in Cyber Security
 
 - *Vietnam: Anatomy of War, 1940–1975* — Gabriel Kolko
 - *The Lord of the Rings* — J.R.R. Tolkien
-- *The Four Agreements* — Don Miguel Ruiz
+- *Scythe* — Neal Shusterman
 
 ### FINAL DESTINATION
 
-A cabin in the woods. 🌲 Far from the launch pad.
+A cabin in the woods. A farm. Away from technology.
 
 <img src="./assets/space/footer.svg" width="100%" alt="End of transmission" />
