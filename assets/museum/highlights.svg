@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Highlights of 2026: current streak 17 days, longest streak 17 days, busiest day 78, favourite weekday Monday, active days 121 / 350, top repo 713 commits">
-<title>Highlights of 2026: current streak 17 days, longest streak 17 days, busiest day 78, favourite weekday Monday, active days 121 / 350, top repo 713 commits</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="320" viewBox="0 0 412 320" role="img" aria-label="Highlights of 2026: current streak 17 days, longest streak 17 days, busiest day 111, favourite weekday Wednesday, active days 121 / 351, top repo 713 commits">
+<title>Highlights of 2026: current streak 17 days, longest streak 17 days, busiest day 111, favourite weekday Wednesday, active days 121 / 351, top repo 713 commits</title>
 <style>
 .d{font-family:'Didot','Bodoni 72','Bodoni MT','Playfair Display',Georgia,'Times New Roman',serif}
 .t{font-family:Georgia,'Iowan Old Style','Palatino Linotype',Palatino,'Times New Roman',serif}
@@ -22,16 +22,16 @@
 <text x="388" y="134" class="d" font-size="20" fill="#1f1c18" text-anchor="end">17 days</text>
 <line x1="54" y1="149" x2="388" y2="149" stroke="#d8cfbf" stroke-width=".8"/><text x="24" y="169" class="d" font-size="13" fill="#b08d57">III.</text>
 <text x="54" y="160" class="sc" font-size="9" fill="#7d5f30">BUSIEST DAY</text>
-<text x="54" y="177" class="t" font-size="12" font-style="italic" fill="#3d372f">Contributions on Dec 13</text>
-<text x="388" y="172" class="d" font-size="20" fill="#1f1c18" text-anchor="end">78</text>
+<text x="54" y="177" class="t" font-size="12" font-style="italic" fill="#3d372f">Contributions on Dec 16</text>
+<text x="388" y="172" class="d" font-size="20" fill="#1f1c18" text-anchor="end">111</text>
 <line x1="54" y1="187" x2="388" y2="187" stroke="#d8cfbf" stroke-width=".8"/><text x="24" y="207" class="d" font-size="13" fill="#b08d57">IV.</text>
 <text x="54" y="198" class="sc" font-size="9" fill="#7d5f30">FAVOURITE WEEKDAY</text>
-<text x="54" y="215" class="t" font-size="12" font-style="italic" fill="#3d372f">16% of all contributions</text>
-<text x="388" y="210" class="d" font-size="20" fill="#1f1c18" text-anchor="end">Monday</text>
+<text x="54" y="215" class="t" font-size="12" font-style="italic" fill="#3d372f">20% of all contributions</text>
+<text x="388" y="210" class="d" font-size="20" fill="#1f1c18" text-anchor="end">Wednesday</text>
 <line x1="54" y1="225" x2="388" y2="225" stroke="#d8cfbf" stroke-width=".8"/><text x="24" y="245" class="d" font-size="13" fill="#b08d57">V.</text>
 <text x="54" y="236" class="sc" font-size="9" fill="#7d5f30">ACTIVE DAYS</text>
-<text x="54" y="253" class="t" font-size="12" font-style="italic" fill="#3d372f">35% of the year so far</text>
-<text x="388" y="248" class="d" font-size="20" fill="#1f1c18" text-anchor="end">121 / 350</text>
+<text x="54" y="253" class="t" font-size="12" font-style="italic" fill="#3d372f">34% of the year so far</text>
+<text x="388" y="248" class="d" font-size="20" fill="#1f1c18" text-anchor="end">121 / 351</text>
 <line x1="54" y1="263" x2="388" y2="263" stroke="#d8cfbf" stroke-width=".8"/><text x="24" y="283" class="d" font-size="13" fill="#b08d57">VI.</text>
 <text x="54" y="274" class="sc" font-size="9" fill="#7d5f30">TOP REPO</text>
 <text x="54" y="291" class="t" font-size="12" font-style="italic" fill="#3d372f">A private repo</text>
