@@ -24,11 +24,11 @@
 <text x="24" y="36" class="mono" font-size="12" letter-spacing="3" fill="#3ee8ff">LANGUAGES IN ORBIT</text>
 <text x="24" y="56" class="mono" font-size="9.5" letter-spacing="1" fill="#8d96c4">WEIGHTED BY 2026 COMMITS</text><circle cx="112" cy="190" r="98" fill="none" stroke="#232b63" stroke-width="1"/>
 <circle cx="112" cy="190" r="98" fill="none" stroke="#3178c6" stroke-width="6" stroke-linecap="round"
-  stroke-dasharray="271.6 615.8" transform="rotate(-90 112 190)"
-  style="animation:draw 1.6s ease-out both 0.00s;--l:271.6"/><circle cx="112" cy="190" r="84" fill="none" stroke="#232b63" stroke-width="1"/>
+  stroke-dasharray="271.9 615.8" transform="rotate(-90 112 190)"
+  style="animation:draw 1.6s ease-out both 0.00s;--l:271.9"/><circle cx="112" cy="190" r="84" fill="none" stroke="#232b63" stroke-width="1"/>
 <circle cx="112" cy="190" r="84" fill="none" stroke="#3572A5" stroke-width="6" stroke-linecap="round"
-  stroke-dasharray="197.9 527.8" transform="rotate(-52 112 190)"
-  style="animation:draw 1.6s ease-out both 0.15s;--l:197.9"/><circle cx="112" cy="190" r="70" fill="none" stroke="#232b63" stroke-width="1"/>
+  stroke-dasharray="197.8 527.8" transform="rotate(-52 112 190)"
+  style="animation:draw 1.6s ease-out both 0.15s;--l:197.8"/><circle cx="112" cy="190" r="70" fill="none" stroke="#232b63" stroke-width="1"/>
 <circle cx="112" cy="190" r="70" fill="none" stroke="#f1e05a" stroke-width="6" stroke-linecap="round"
   stroke-dasharray="32.3 439.8" transform="rotate(-14 112 190)"
   style="animation:draw 1.6s ease-out both 0.30s;--l:32.3"/><circle cx="112" cy="190" r="56" fill="none" stroke="#232b63" stroke-width="1"/>
@@ -56,7 +56,7 @@
 <text x="250" y="200" class="sans" font-size="13" fill="#eef1ff">HTML</text>
 <text x="388" y="200" class="mono" font-size="11.5" fill="#8d96c4" text-anchor="end">5.1%</text>
 <rect x="250" y="207" width="138" height="2" rx="1" fill="#232b63"/>
-<rect x="250" y="207" width="7.1" height="2" rx="1" fill="#e34c26"/><circle cx="236" cy="232" r="5" fill="#a91e50"/>
+<rect x="250" y="207" width="7.0" height="2" rx="1" fill="#e34c26"/><circle cx="236" cy="232" r="5" fill="#a91e50"/>
 <text x="250" y="236" class="sans" font-size="13" fill="#eef1ff">EJS</text>
 <text x="388" y="236" class="mono" font-size="11.5" fill="#8d96c4" text-anchor="end">1.7%</text>
 <rect x="250" y="243" width="138" height="2" rx="1" fill="#232b63"/>

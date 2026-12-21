@@ -50,20 +50,20 @@
 <rect x="24" y="110" width="290.0" height="11" rx="2" fill="url(#w-terracotta)"/>
 <path d="M24,110.5 h290.0 M24,120.5 h290.0" class="st" stroke="#643623" stroke-width="1"/><text x="24" y="135" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">PYTHON</text>
 <text x="388" y="135" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">37.5%</text>
-<rect x="24" y="141" width="246.5" height="11" rx="2" fill="url(#w-indigo)"/>
-<path d="M24,141.5 h246.5 M24,151.5 h246.5" class="st" stroke="#263649" stroke-width="1"/><text x="24" y="166" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">JAVASCRIPT</text>
+<rect x="24" y="141" width="246.1" height="11" rx="2" fill="url(#w-indigo)"/>
+<path d="M24,141.5 h246.1 M24,151.5 h246.1" class="st" stroke="#263649" stroke-width="1"/><text x="24" y="166" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">JAVASCRIPT</text>
 <text x="388" y="166" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">7.3%</text>
-<rect x="24" y="172" width="48.3" height="11" rx="2" fill="url(#w-ochre)"/>
-<path d="M24,172.5 h48.3 M24,182.5 h48.3" class="st" stroke="#79612c" stroke-width="1"/><text x="24" y="197" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">HTML</text>
+<rect x="24" y="172" width="48.2" height="11" rx="2" fill="url(#w-ochre)"/>
+<path d="M24,172.5 h48.2 M24,182.5 h48.2" class="st" stroke="#79612c" stroke-width="1"/><text x="24" y="197" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">HTML</text>
 <text x="388" y="197" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">5.1%</text>
-<rect x="24" y="203" width="33.6" height="11" rx="2" fill="url(#w-sage)"/>
-<path d="M24,203.5 h33.6 M24,213.5 h33.6" class="st" stroke="#4a5333" stroke-width="1"/><text x="24" y="228" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">EJS</text>
+<rect x="24" y="203" width="33.5" height="11" rx="2" fill="url(#w-sage)"/>
+<path d="M24,203.5 h33.5 M24,213.5 h33.5" class="st" stroke="#4a5333" stroke-width="1"/><text x="24" y="228" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">EJS</text>
 <text x="388" y="228" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">1.7%</text>
 <rect x="24" y="234" width="11.1" height="11" rx="2" fill="url(#w-rust)"/>
 <path d="M24,234.5 h11.1 M24,244.5 h11.1" class="st" stroke="#542319" stroke-width="1"/><text x="24" y="259" class="c" font-size="10.5" letter-spacing="1.4" fill="#2b3242">OTHER</text>
 <text x="388" y="259" class="t" font-size="11.5" font-style="italic" fill="#6b5a3e" text-anchor="end">4.2%</text>
-<rect x="24" y="265" width="27.9" height="11" rx="2" fill="url(#w-green)"/>
-<path d="M24,265.5 h27.9 M24,275.5 h27.9" class="st" stroke="#26311f" stroke-width="1"/>
+<rect x="24" y="265" width="27.8" height="11" rx="2" fill="url(#w-green)"/>
+<path d="M24,265.5 h27.8 M24,275.5 h27.8" class="st" stroke="#26311f" stroke-width="1"/>
 </g>
 <rect x=".5" y=".5" width="411" height="319" rx="4" fill="none" stroke="#bfae86"/>
 </svg>
