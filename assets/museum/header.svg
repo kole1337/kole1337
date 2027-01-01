@@ -48,7 +48,7 @@
 <rect x="556" y="44" width="200" height="146" fill="url(#varnish)"/>
 
   <g filter="url(#shadow)"><rect x="594" y="220" width="124" height="34" fill="#fbf8f2"/></g>
-  <text x="656" y="234" class="t" font-size="9.5" font-style="italic" fill="#1f1c18" text-anchor="middle">Untitled (Ship It), 2026</text>
+  <text x="656" y="234" class="t" font-size="9.5" font-style="italic" fill="#1f1c18" text-anchor="middle">Untitled (Ship It), 2027</text>
   <text x="656" y="247" class="t" font-size="8" fill="#6f675c" text-anchor="middle">TypeScript on silicon</text>
 
   <g stroke="#7d5f30" stroke-width="3">
